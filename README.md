@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  📍 Dublin, Ireland • 🟢 Stamp 1G – no sponsorship needed • ✉️ mssdhanush@gmail.com
+  📍 Dublin, Ireland  • ✉️ mssdhanush@gmail.com
 </p>
 
 <p align="center">
